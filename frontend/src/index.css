@@ -1,0 +1,4 @@
+/* basic resets */
+* { box-sizing: border-box; }
+html,body,#root { height:100%; margin:0; font-family: Inter, "Segoe UI", Roboto, sans-serif; }
+a { color: inherit; text-decoration: none; }
